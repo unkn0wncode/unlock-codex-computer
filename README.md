@@ -18,6 +18,7 @@ registered through a marketplace you own so the gating stops hiding it.
 ## Usage
 
 ```bash
+chmod +x unlock-computer-use.sh   # only needed if you downloaded the ZIP/raw file
 ./unlock-computer-use.sh
 ```
 
